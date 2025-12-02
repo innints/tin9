@@ -1,11 +1,6 @@
 {
-  "posts": [
-    {
-      "id": 1,
-      "title": "hello"
-    }
-  ],
-  "profile": {
-    "name": "typicode"
-  }
+  "doctors": [
+    {"id":1,"name": "John", "surname": "Mny"},
+    {"id":2,"name": "Ldody", "surname": "February"}
+  ]
 }
