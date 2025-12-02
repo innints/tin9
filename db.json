@@ -1,7 +1,11 @@
 {
-  "doctors": [
-    {name: "John", surname: "Mny"},
-    {name: "Jane", surname: "Losoe"},
-    {name: "Ldody", surname: "February"}
-  ]
+  "posts": [
+    {
+      "id": 1,
+      "title": "hello"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
 }
